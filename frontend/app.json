@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "MediCare Clinic",
+    "slug": "MediCare-Clinic",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/medi.png",
+    "scheme": "MediCare Clinic",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/medi.png",
+        "backgroundImage": "./assets/images/medi.png",
+        "monochromeImage": "./assets/images/medi.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/medi.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/medi.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ],
+      "expo-web-browser",
+      "@react-native-community/datetimepicker"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "034a5460-ae38-4807-9c1c-cffdad42f823"
+      }
+    }
+  }
+}
