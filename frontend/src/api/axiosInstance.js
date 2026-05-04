@@ -1,7 +1,7 @@
 import axios from 'axios';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
-const API_BASE_URL = process.env.EXPO_PUBLIC_API_URL || 'http://10.166.8.134:5000/api';
+const API_BASE_URL = process.env.EXPO_PUBLIC_API_URL || 'https://medicare-production-6ba2.up.railway.app/api';
 const SERVER_ORIGIN = API_BASE_URL.replace('/api', '');
 
 const getApiBaseUrl = () => API_BASE_URL;
